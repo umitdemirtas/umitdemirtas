@@ -21,12 +21,12 @@ kept for reference.
 
 What I can show, I write about:
 
-- [jukiper.com](https://jukiper.com) — JUKIPER, my software studio. It builds its own products and writes about how.
+- [jukiper.com](https://jukiper.com) — JUKIPER, my engineering blog: field notes on infrastructure, automation, software architecture and AI.
 - [umitdemirtas.com](https://umitdemirtas.com) — virtualization and cloud automation, since 2018
 
 **Credentials**
 
-VMware vExpert · CKA · VMware Certified Master Specialist – Cloud Native
+5× VMware vExpert · CKA · VMware Certified Master Specialist – Cloud Native
 
 **Reach me**
 
