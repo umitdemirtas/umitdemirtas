@@ -30,4 +30,4 @@ What I can show, I write about:
 
 **Reach me**
 
-[LinkedIn](https://www.linkedin.com/in/umitdemirtas/) · [X](https://x.com/vumit77) · umit.demirtaas@gmail.com
+[LinkedIn](https://www.linkedin.com/in/umitdemirtas/) · [X](https://x.com/vumit77) · info@jukiper.com
