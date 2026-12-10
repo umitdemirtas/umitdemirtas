@@ -1,17 +1,18 @@
-## Umit Demirtas
+## Ümit Demirtaş
 
-I turn infrastructure into software.
+I automate infrastructure for a living — from orchestration workflows to AI agents that investigate production incidents.
 
-VP of Cloud Native Engineering at ANKASOFT. I lead the engineering team that designs
-event-driven, multi-tenant systems on Kubernetes — and automates the layer underneath
-them instead of clicking through it.
+VP of Cloud Native Engineering at ANKASOFT. I lead software engineers, AI engineers, AI consultants
+and forward deployed engineers — and I still write code. My work sits where infrastructure,
+automation and AI meet.
 
 **What I work on**
 
-- Event-driven microservices and multi-tenant SaaS backends — DDD, ADRs, hands-on code review
-- Kubernetes platform engineering — production clusters on AKS/EKS, hybrid control planes joining VMware, AWS and Azure
-- Infrastructure as Code — Terraform and Ansible, version-controlled, no manual provisioning
-- AI-driven automation — agents and orchestration wired into real delivery pipelines, not demos
+- AI for Infrastructure & Operations — AI SRE for Kubernetes, agentic automation on top of existing workflows, LLM platforms
+- Automation & Orchestration — VCF, Aria Automation / Orchestrator, Crossplane, Argo Workflows, n8n
+- Software Architecture — event-driven microservices, DDD and multi-tenant SaaS backends, hands-on code review
+- Kubernetes & Platform Engineering — production clusters, GitOps, hybrid control planes joining VMware, AWS and Azure
+- Infrastructure as Code — Terraform, Ansible and Crossplane, version-controlled, no manual provisioning
 
 **Where the code is**
 
@@ -19,14 +20,12 @@ Most of what I build lives in private repositories: client platforms and product
 The public repos here are earlier VMware Aria / vRealize Orchestrator automation work,
 kept for reference.
 
-What I can show, I write about:
-
-- [jukiper.com](https://jukiper.com) — JUKIPER, my engineering blog: field notes on infrastructure, automation, software architecture and AI.
-- [umitdemirtas.com](https://umitdemirtas.com) — virtualization and cloud automation, since 2018
+What I can show, I write about at [jukiper.com](https://jukiper.com) — JUKIPER, my engineering blog:
+field notes on infrastructure, automation, software architecture and AI.
 
 **Credentials**
 
-5× VMware vExpert · CKA · VMware Certified Master Specialist – Cloud Native
+5× VMware vExpert · 2× VCAP · VMware Master Specialist (Cloud Native) · CKA · FinOps Certified Practitioner
 
 **Reach me**
 
