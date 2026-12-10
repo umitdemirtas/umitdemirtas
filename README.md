@@ -1,6 +1,6 @@
 ## Ümit Demirtaş
 
-I automate infrastructure for a living — from orchestration workflows to AI agents that investigate production incidents.
+I build infrastructure that runs itself: automation, orchestration and AI for operations.
 
 VP of Cloud Native Engineering at ANKASOFT. I lead software engineers, AI engineers, AI consultants
 and forward deployed engineers — and I still write code. My work sits where infrastructure,
